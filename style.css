@@ -1,0 +1,48 @@
+body {
+    font-family: sans-serif;
+}
+
+header {
+    background-color: rgb(119, 239, 255);
+    border-radius: 20px;
+    padding: 5px;
+}
+
+header a {
+    background-color: white;
+    padding: 4px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+main h1 {
+    background-color: rgb(128, 247, 247);
+    text-align: center;
+    border-radius: 10px;
+}
+
+footer {
+    background-color: rgb(233, 153, 253);
+    padding: 5px;
+}
+
+footer p {
+    background-color: white;
+    padding: 3px;
+}
+
+.algo {
+    background-color: brown;
+    color:white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.algo2 {
+    border: 1px solid rgb(112, 112, 240);
+    border-radius: 20px;
+}
+
+main h2 {
+    color: blue;
+}
